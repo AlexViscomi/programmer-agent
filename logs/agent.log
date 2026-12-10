@@ -1,0 +1,320 @@
+2026-10-27 15:44:18,926 INFO hermes_cli.boot_bootstrap: home maintenance: code changed to 8a33891bdd58, running steps
+2026-10-27 15:46:45,481 INFO hermes_cli.plugins: Plugin 'browser-browser-use' registered browser provider: browser-use
+2026-10-27 15:46:45,482 INFO hermes_cli.plugins: Plugin 'browser-browserbase' registered browser provider: browserbase
+2026-10-27 15:46:45,483 INFO hermes_cli.plugins: Plugin 'browser-firecrawl' registered browser provider: firecrawl
+2026-10-27 15:46:45,514 INFO hermes_cli.plugins: Plugin 'deepinfra' registered image_gen provider: deepinfra
+2026-10-27 15:46:45,515 INFO hermes_cli.plugins: Plugin 'fal' registered image_gen provider: fal
+2026-10-27 15:46:45,515 INFO hermes_cli.plugins: Plugin 'krea' registered image_gen provider: krea
+2026-10-27 15:46:45,516 INFO hermes_cli.plugins: Plugin 'meta-ai-image-gen' registered image_gen provider: meta-ai
+2026-10-27 15:46:45,516 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-10-27 15:46:45,517 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-10-27 15:46:45,518 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: openrouter
+2026-10-27 15:46:45,518 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: nous
+2026-10-27 15:46:45,519 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-10-27 15:46:45,553 INFO hermes_cli.plugins: Plugin 'deepinfra' registered video_gen provider: deepinfra
+2026-10-27 15:46:45,553 INFO hermes_cli.plugins: Plugin 'fal' registered video_gen provider: fal
+2026-10-27 15:46:45,554 INFO hermes_cli.plugins: Plugin 'openrouter' registered video_gen provider: openrouter
+2026-10-27 15:46:45,555 INFO hermes_cli.plugins: Plugin 'xai' registered video_gen provider: xai
+2026-10-27 15:46:45,562 INFO hermes_cli.plugins: Plugin 'web-brave-free' registered web provider: brave-free
+2026-10-27 15:46:45,564 INFO hermes_cli.plugins: Plugin 'web-ddgs' registered web provider: ddgs
+2026-10-27 15:46:45,568 INFO hermes_cli.plugins: Plugin 'web-exa' registered web provider: exa
+2026-10-27 15:46:45,574 INFO hermes_cli.plugins: Plugin 'web-firecrawl' registered web provider: firecrawl
+2026-10-27 15:46:45,576 INFO hermes_cli.plugins: Plugin 'web-keenable' registered web provider: keenable
+2026-10-27 15:46:45,579 INFO hermes_cli.plugins: Plugin 'web-openai-native' registered web provider: openai-native
+2026-10-27 15:46:45,581 INFO hermes_cli.plugins: Plugin 'web-parallel' registered web provider: parallel
+2026-10-27 15:46:45,583 INFO hermes_cli.plugins: Plugin 'web-perplexity' registered web provider: perplexity
+2026-10-27 15:46:45,586 INFO hermes_cli.plugins: Plugin 'web-searxng' registered web provider: searxng
+2026-10-27 15:46:45,588 INFO hermes_cli.plugins: Plugin 'web-tavily' registered web provider: tavily
+2026-10-27 15:46:45,591 INFO hermes_cli.plugins: Plugin 'web-xai' registered web provider: xai
+2026-10-27 15:46:45,592 INFO hermes_cli.plugins: Plugin discovery complete: 57 found, 52 enabled
+2026-10-27 15:46:49,029 INFO tools.registry: check_fn check_browser_back_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 15:46:49,030 INFO tools.registry: check_fn _browser_cdp_check returned False; dependent tools will be unavailable this turn
+2026-10-27 15:46:49,030 INFO tools.registry: check_fn check_browser_click_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 15:46:49,030 INFO tools.registry: check_fn check_browser_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 15:46:49,031 INFO tools.registry: check_fn _browser_dialog_check returned False; dependent tools will be unavailable this turn
+2026-10-27 15:46:52,589 INFO tools.registry: check_fn check_browser_navigate_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 15:46:52,590 INFO tools.registry: check_fn check_browser_press_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 15:46:52,590 INFO tools.registry: check_fn check_browser_scroll_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 15:46:52,590 INFO tools.registry: check_fn check_browser_snapshot_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 15:46:52,591 INFO tools.registry: check_fn check_browser_type_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 15:46:52,591 INFO tools.registry: check_fn check_browser_vision_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 15:46:52,596 INFO tools.registry: check_fn check_image_generation_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 15:46:52,596 INFO tools.registry: check_fn <lambda> returned False; dependent tools will be unavailable this turn
+2026-10-27 15:46:52,673 INFO agent.model_metadata: Cached context length qwen3.5:9b@http://127.0.0.1:11434/v1 -> 262,144 tokens
+2026-10-27 15:46:52,674 INFO tools.tool_search: tool_search activated (tier 1): 22 core/visible tools kept, 5 deferred (~4851 tokens), listing full (budget ~4000 tokens)
+2026-10-27 15:46:52,675 INFO tools.registry: check_fn _a2a_tools_available returned False; dependent tools will be unavailable this turn
+2026-10-27 15:46:52,675 INFO tools.registry: check_fn check_discord_tool_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 15:46:52,675 INFO tools.registry: check_fn _check_feishu returned False; dependent tools will be unavailable this turn
+2026-10-27 15:46:52,679 INFO tools.registry: check_fn _check_yuanbao returned False; dependent tools will be unavailable this turn
+2026-10-27 15:46:52,679 INFO tools.registry: check_fn _check_spotify_available returned False; dependent tools will be unavailable this turn
+2026-10-27 15:46:52,688 WARNING agent.auxiliary_client: resolve_provider_client: named custom provider 'Ollama' has no resolvable api_key — request will be sent with placeholder no-key-required and will 401 on auth-required endpoints
+2026-10-27 15:46:52,688 INFO agent.auxiliary_client: Vision auto-detect: using main provider ollama-launch (qwen3.5:9b)
+2026-10-27 15:46:52,691 INFO agent.credential_pool: credential pool: no available entries (all exhausted or empty)
+2026-10-27 15:46:52,691 INFO tools.registry: check_fn check_video_generation_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 15:46:52,691 INFO tools.registry: check_fn _check_xai_video_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 15:46:52,692 INFO agent.credential_pool: credential pool: no available entries (all exhausted or empty)
+2026-10-27 15:46:52,692 INFO tools.registry: check_fn check_x_search_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 15:46:52,710 INFO run_agent: Loaded environment variables from /Users/scomi/.hermes/profiles/programmer/.env
+2026-10-27 15:47:11,102 WARNING cli: Background MCP discovery previously exited with no connected servers; retrying discovery thread
+2026-10-27 15:47:11,122 INFO run_agent: OpenAI client created (agent_init, shared=True) thread=Thread-6 (_tui_process_loop):6214201344 provider=custom base_url=http://127.0.0.1:11434/v1 model=qwen3.5:9b
+2026-10-27 15:47:11,148 INFO tools.tool_search: tool_search activated (tier 1): 22 core/visible tools kept, 5 deferred (~4851 tokens), listing full (budget ~4000 tokens)
+2026-10-27 15:47:11,283 INFO [20261027_154648_da5e39] agent.turn_context: conversation turn: session=20261027_154648_da5e39 model=qwen3.5:9b provider=custom platform=cli history=0 msg='can you write a basic python file with a for loop counting to ten in this local ...'
+2026-10-27 15:47:11,460 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-9 (<lambda>):6353448960 provider=custom base_url=http://127.0.0.1:11434/v1 model=qwen3.5:9b
+2026-10-27 15:47:20,192 INFO run_agent: Interrupt requested (hard): explicit stop requested
+2026-10-27 15:47:20,276 INFO [20261027_154648_da5e39] run_agent: OpenAI client aborted (stream_interrupt_abort, shared=False, tcp_force_closed=1, deferred_close=stranger_thread) thread=Thread-8 (_chat_run_agent):6281506816 provider=custom base_url=http://127.0.0.1:11434/v1 model=qwen3.5:9b
+2026-10-27 15:47:20,278 INFO run_agent: OpenAI client closed (stream_error_cleanup, shared=False, tcp_force_closed=0) thread=Thread-9 (<lambda>):6353448960 provider=custom base_url=http://127.0.0.1:11434/v1 model=qwen3.5:9b
+2026-10-27 15:47:20,281 INFO [20261027_154648_da5e39] agent.conversation_loop: Turn ended: reason=interrupted_during_api_call model=qwen3.5:9b api_calls=1/500 budget=1/500 tool_turns=0 last_msg_role=user response_len=65 session=20261027_154648_da5e39
+2026-10-27 15:47:20,286 INFO agent.auxiliary_client: Auxiliary auto-detect: using main provider custom (qwen3.5:9b)
+2026-10-27 15:47:20,287 INFO agent.auxiliary_client: Auxiliary title_generation: using custom (qwen3.5:9b) at http://127.0.0.1:11434/v1/
+2026-10-27 15:47:22,614 INFO cli: CLI cleanup calling memory shutdown for session 20261027_154648_da5e39 with 2 message(s)
+2026-10-27 15:48:37,999 INFO hermes_cli.plugins: Plugin 'browser-browser-use' registered browser provider: browser-use
+2026-10-27 15:48:38,001 INFO hermes_cli.plugins: Plugin 'browser-browserbase' registered browser provider: browserbase
+2026-10-27 15:48:38,013 INFO hermes_cli.plugins: Plugin 'browser-firecrawl' registered browser provider: firecrawl
+2026-10-27 15:48:38,050 INFO hermes_cli.plugins: Plugin 'deepinfra' registered image_gen provider: deepinfra
+2026-10-27 15:48:38,051 INFO hermes_cli.plugins: Plugin 'fal' registered image_gen provider: fal
+2026-10-27 15:48:38,052 INFO hermes_cli.plugins: Plugin 'krea' registered image_gen provider: krea
+2026-10-27 15:48:38,053 INFO hermes_cli.plugins: Plugin 'meta-ai-image-gen' registered image_gen provider: meta-ai
+2026-10-27 15:48:38,054 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-10-27 15:48:38,055 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-10-27 15:48:38,056 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: openrouter
+2026-10-27 15:48:38,057 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: nous
+2026-10-27 15:48:38,059 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-10-27 15:48:38,084 INFO hermes_cli.plugins: Plugin 'deepinfra' registered video_gen provider: deepinfra
+2026-10-27 15:48:38,085 INFO hermes_cli.plugins: Plugin 'fal' registered video_gen provider: fal
+2026-10-27 15:48:38,086 INFO hermes_cli.plugins: Plugin 'openrouter' registered video_gen provider: openrouter
+2026-10-27 15:48:38,087 INFO hermes_cli.plugins: Plugin 'xai' registered video_gen provider: xai
+2026-10-27 15:48:38,092 INFO hermes_cli.plugins: Plugin 'web-brave-free' registered web provider: brave-free
+2026-10-27 15:48:38,095 INFO hermes_cli.plugins: Plugin 'web-ddgs' registered web provider: ddgs
+2026-10-27 15:48:38,097 INFO hermes_cli.plugins: Plugin 'web-exa' registered web provider: exa
+2026-10-27 15:48:38,103 INFO hermes_cli.plugins: Plugin 'web-firecrawl' registered web provider: firecrawl
+2026-10-27 15:48:38,106 INFO hermes_cli.plugins: Plugin 'web-keenable' registered web provider: keenable
+2026-10-27 15:48:38,109 INFO hermes_cli.plugins: Plugin 'web-openai-native' registered web provider: openai-native
+2026-10-27 15:48:38,111 INFO hermes_cli.plugins: Plugin 'web-parallel' registered web provider: parallel
+2026-10-27 15:48:38,113 INFO hermes_cli.plugins: Plugin 'web-perplexity' registered web provider: perplexity
+2026-10-27 15:48:38,116 INFO hermes_cli.plugins: Plugin 'web-searxng' registered web provider: searxng
+2026-10-27 15:48:38,119 INFO hermes_cli.plugins: Plugin 'web-tavily' registered web provider: tavily
+2026-10-27 15:48:38,122 INFO hermes_cli.plugins: Plugin 'web-xai' registered web provider: xai
+2026-10-27 15:48:38,124 INFO hermes_cli.plugins: Plugin discovery complete: 57 found, 52 enabled
+2026-10-27 15:48:38,570 INFO tools.registry: check_fn check_browser_back_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 15:48:38,571 INFO tools.registry: check_fn _browser_cdp_check returned False; dependent tools will be unavailable this turn
+2026-10-27 15:48:38,571 INFO tools.registry: check_fn check_browser_click_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 15:48:38,571 INFO tools.registry: check_fn check_browser_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 15:48:38,571 INFO tools.registry: check_fn _browser_dialog_check returned False; dependent tools will be unavailable this turn
+2026-10-27 15:48:38,660 INFO tools.registry: check_fn check_browser_navigate_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 15:48:38,661 INFO tools.registry: check_fn check_browser_press_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 15:48:38,661 INFO tools.registry: check_fn check_browser_scroll_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 15:48:38,661 INFO tools.registry: check_fn check_browser_snapshot_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 15:48:38,662 INFO tools.registry: check_fn check_browser_type_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 15:48:38,662 INFO tools.registry: check_fn check_browser_vision_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 15:48:38,667 INFO tools.registry: check_fn check_image_generation_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 15:48:38,668 INFO tools.registry: check_fn <lambda> returned False; dependent tools will be unavailable this turn
+2026-10-27 15:48:38,687 WARNING agent.auxiliary_unavailable: Auxiliary Nous client unavailable: Nous Portal runtime credentials unavailable: Hermes is not logged into Nous Portal. Run `hermes -p programmer model` to re-authenticate. (code: nous_auth_missing)
+2026-10-27 15:48:38,687 WARNING agent.auxiliary_client: Auxiliary Nous client unavailable: no Nous authentication found (run: hermes auth).
+2026-10-27 15:48:38,687 WARNING agent.auxiliary_client: resolve_provider_client: nous requested but Nous Portal not configured (run: hermes auth)
+2026-10-27 15:48:38,693 WARNING agent.auxiliary_client: Auxiliary Nous client unavailable: no Nous authentication found (run: hermes auth).
+2026-10-27 15:48:38,693 WARNING agent.auxiliary_client: resolve_provider_client: nous requested but Nous Portal not configured (run: hermes auth)
+2026-10-27 15:48:38,694 INFO tools.registry: check_fn check_vision_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 15:48:38,738 INFO tools.tool_search: tool_search activated (tier 1): 21 core/visible tools kept, 5 deferred (~4851 tokens), listing full (budget ~1638 tokens)
+2026-10-27 15:48:38,738 INFO tools.registry: check_fn _a2a_tools_available returned False; dependent tools will be unavailable this turn
+2026-10-27 15:48:38,738 INFO tools.registry: check_fn check_discord_tool_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 15:48:38,739 INFO tools.registry: check_fn _check_feishu returned False; dependent tools will be unavailable this turn
+2026-10-27 15:48:38,742 INFO tools.registry: check_fn _check_yuanbao returned False; dependent tools will be unavailable this turn
+2026-10-27 15:48:38,743 INFO tools.registry: check_fn _check_spotify_available returned False; dependent tools will be unavailable this turn
+2026-10-27 15:48:38,749 WARNING agent.auxiliary_client: Auxiliary Nous client unavailable: no Nous authentication found (run: hermes auth).
+2026-10-27 15:48:38,749 WARNING agent.auxiliary_client: resolve_provider_client: nous requested but Nous Portal not configured (run: hermes auth)
+2026-10-27 15:48:38,756 WARNING agent.auxiliary_client: Auxiliary Nous client unavailable: no Nous authentication found (run: hermes auth).
+2026-10-27 15:48:38,756 WARNING agent.auxiliary_client: resolve_provider_client: nous requested but Nous Portal not configured (run: hermes auth)
+2026-10-27 15:48:38,756 INFO tools.registry: check_fn check_video_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 15:48:38,758 INFO agent.credential_pool: credential pool: no available entries (all exhausted or empty)
+2026-10-27 15:48:38,758 INFO tools.registry: check_fn check_video_generation_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 15:48:38,758 INFO tools.registry: check_fn _check_xai_video_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 15:48:38,759 INFO agent.credential_pool: credential pool: no available entries (all exhausted or empty)
+2026-10-27 15:48:38,759 INFO tools.registry: check_fn check_x_search_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 15:48:38,814 INFO run_agent: Loaded environment variables from /Users/scomi/.hermes/profiles/programmer/.env
+2026-10-27 15:48:47,621 WARNING cli: Background MCP discovery previously exited with no connected servers; retrying discovery thread
+2026-10-27 15:48:47,640 INFO run_agent: OpenAI client created (agent_init, shared=True) thread=Thread-6 (_tui_process_loop):6190051328 provider=custom base_url=http://127.0.0.1:11434/v1 model=qwen2.5-coder:14b
+2026-10-27 15:48:47,660 INFO tools.tool_search: tool_search activated (tier 1): 21 core/visible tools kept, 5 deferred (~4851 tokens), listing full (budget ~1638 tokens)
+2026-10-27 16:19:41,005 INFO hermes_cli.plugins: Plugin 'browser-browser-use' registered browser provider: browser-use
+2026-10-27 16:19:41,009 INFO hermes_cli.plugins: Plugin 'browser-browserbase' registered browser provider: browserbase
+2026-10-27 16:19:41,011 INFO hermes_cli.plugins: Plugin 'browser-firecrawl' registered browser provider: firecrawl
+2026-10-27 16:19:41,048 INFO hermes_cli.plugins: Plugin 'deepinfra' registered image_gen provider: deepinfra
+2026-10-27 16:19:41,049 INFO hermes_cli.plugins: Plugin 'fal' registered image_gen provider: fal
+2026-10-27 16:19:41,051 INFO hermes_cli.plugins: Plugin 'krea' registered image_gen provider: krea
+2026-10-27 16:19:41,052 INFO hermes_cli.plugins: Plugin 'meta-ai-image-gen' registered image_gen provider: meta-ai
+2026-10-27 16:19:41,053 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-10-27 16:19:41,055 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-10-27 16:19:41,057 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: openrouter
+2026-10-27 16:19:41,057 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: nous
+2026-10-27 16:19:41,060 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-10-27 16:19:41,084 INFO hermes_cli.plugins: Plugin 'deepinfra' registered video_gen provider: deepinfra
+2026-10-27 16:19:41,085 INFO hermes_cli.plugins: Plugin 'fal' registered video_gen provider: fal
+2026-10-27 16:19:41,086 INFO hermes_cli.plugins: Plugin 'openrouter' registered video_gen provider: openrouter
+2026-10-27 16:19:41,089 INFO hermes_cli.plugins: Plugin 'xai' registered video_gen provider: xai
+2026-10-27 16:19:41,098 INFO hermes_cli.plugins: Plugin 'web-brave-free' registered web provider: brave-free
+2026-10-27 16:19:41,101 INFO hermes_cli.plugins: Plugin 'web-ddgs' registered web provider: ddgs
+2026-10-27 16:19:41,103 INFO hermes_cli.plugins: Plugin 'web-exa' registered web provider: exa
+2026-10-27 16:19:41,109 INFO hermes_cli.plugins: Plugin 'web-firecrawl' registered web provider: firecrawl
+2026-10-27 16:19:41,111 INFO hermes_cli.plugins: Plugin 'web-keenable' registered web provider: keenable
+2026-10-27 16:19:41,115 INFO hermes_cli.plugins: Plugin 'web-openai-native' registered web provider: openai-native
+2026-10-27 16:19:41,117 INFO hermes_cli.plugins: Plugin 'web-parallel' registered web provider: parallel
+2026-10-27 16:19:41,121 INFO hermes_cli.plugins: Plugin 'web-perplexity' registered web provider: perplexity
+2026-10-27 16:19:41,124 INFO hermes_cli.plugins: Plugin 'web-searxng' registered web provider: searxng
+2026-10-27 16:19:41,127 INFO hermes_cli.plugins: Plugin 'web-tavily' registered web provider: tavily
+2026-10-27 16:19:41,133 INFO hermes_cli.plugins: Plugin 'web-xai' registered web provider: xai
+2026-10-27 16:19:41,135 INFO hermes_cli.plugins: Plugin discovery complete: 57 found, 52 enabled
+2026-10-27 16:19:41,572 INFO tools.registry: check_fn check_browser_back_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:19:41,573 INFO tools.registry: check_fn _browser_cdp_check returned False; dependent tools will be unavailable this turn
+2026-10-27 16:19:41,573 INFO tools.registry: check_fn check_browser_click_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:19:41,573 INFO tools.registry: check_fn check_browser_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:19:41,574 INFO tools.registry: check_fn _browser_dialog_check returned False; dependent tools will be unavailable this turn
+2026-10-27 16:19:42,054 INFO tools.registry: check_fn check_browser_navigate_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:19:42,054 INFO tools.registry: check_fn check_browser_press_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:19:42,054 INFO tools.registry: check_fn check_browser_scroll_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:19:42,055 INFO tools.registry: check_fn check_browser_snapshot_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:19:42,055 INFO tools.registry: check_fn check_browser_type_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:19:42,056 INFO tools.registry: check_fn check_browser_vision_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:19:42,061 INFO tools.registry: check_fn check_image_generation_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:19:42,062 INFO tools.registry: check_fn <lambda> returned False; dependent tools will be unavailable this turn
+2026-10-27 16:19:42,187 INFO agent.model_metadata: Cached context length gemma4:e4b@http://127.0.0.1:11434/v1 -> 131,072 tokens
+2026-10-27 16:19:42,189 INFO tools.tool_search: tool_search activated (tier 1): 22 core/visible tools kept, 5 deferred (~4851 tokens), listing full (budget ~4000 tokens)
+2026-10-27 16:19:42,189 INFO tools.registry: check_fn _a2a_tools_available returned False; dependent tools will be unavailable this turn
+2026-10-27 16:19:42,190 INFO tools.registry: check_fn check_discord_tool_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:19:42,190 INFO tools.registry: check_fn _check_feishu returned False; dependent tools will be unavailable this turn
+2026-10-27 16:19:42,194 INFO tools.registry: check_fn _check_yuanbao returned False; dependent tools will be unavailable this turn
+2026-10-27 16:19:42,195 INFO tools.registry: check_fn _check_spotify_available returned False; dependent tools will be unavailable this turn
+2026-10-27 16:19:42,216 WARNING agent.auxiliary_client: resolve_provider_client: named custom provider 'Ollama' has no resolvable api_key — request will be sent with placeholder no-key-required and will 401 on auth-required endpoints
+2026-10-27 16:19:42,217 INFO agent.auxiliary_client: Vision auto-detect: using main provider ollama-launch (gemma4:e4b)
+2026-10-27 16:19:42,219 INFO agent.credential_pool: credential pool: no available entries (all exhausted or empty)
+2026-10-27 16:19:42,220 INFO tools.registry: check_fn check_video_generation_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:19:42,220 INFO tools.registry: check_fn _check_xai_video_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:19:42,221 INFO agent.credential_pool: credential pool: no available entries (all exhausted or empty)
+2026-10-27 16:19:42,221 INFO tools.registry: check_fn check_x_search_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:19:42,254 INFO run_agent: Loaded environment variables from /Users/scomi/.hermes/profiles/programmer/.env
+2026-10-27 16:20:11,407 INFO hermes_cli.plugins: Plugin 'browser-browser-use' registered browser provider: browser-use
+2026-10-27 16:20:11,410 INFO hermes_cli.plugins: Plugin 'browser-browserbase' registered browser provider: browserbase
+2026-10-27 16:20:11,413 INFO hermes_cli.plugins: Plugin 'browser-firecrawl' registered browser provider: firecrawl
+2026-10-27 16:20:11,447 INFO hermes_cli.plugins: Plugin 'deepinfra' registered image_gen provider: deepinfra
+2026-10-27 16:20:11,448 INFO hermes_cli.plugins: Plugin 'fal' registered image_gen provider: fal
+2026-10-27 16:20:11,451 INFO hermes_cli.plugins: Plugin 'krea' registered image_gen provider: krea
+2026-10-27 16:20:11,452 INFO hermes_cli.plugins: Plugin 'meta-ai-image-gen' registered image_gen provider: meta-ai
+2026-10-27 16:20:11,454 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-10-27 16:20:11,456 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-10-27 16:20:11,457 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: openrouter
+2026-10-27 16:20:11,457 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: nous
+2026-10-27 16:20:11,461 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-10-27 16:20:11,496 INFO hermes_cli.plugins: Plugin 'deepinfra' registered video_gen provider: deepinfra
+2026-10-27 16:20:11,498 INFO hermes_cli.plugins: Plugin 'fal' registered video_gen provider: fal
+2026-10-27 16:20:11,500 INFO hermes_cli.plugins: Plugin 'openrouter' registered video_gen provider: openrouter
+2026-10-27 16:20:11,503 INFO hermes_cli.plugins: Plugin 'xai' registered video_gen provider: xai
+2026-10-27 16:20:11,509 INFO hermes_cli.plugins: Plugin 'web-brave-free' registered web provider: brave-free
+2026-10-27 16:20:11,513 INFO hermes_cli.plugins: Plugin 'web-ddgs' registered web provider: ddgs
+2026-10-27 16:20:11,518 INFO hermes_cli.plugins: Plugin 'web-exa' registered web provider: exa
+2026-10-27 16:20:11,524 INFO hermes_cli.plugins: Plugin 'web-firecrawl' registered web provider: firecrawl
+2026-10-27 16:20:11,525 INFO hermes_cli.plugins: Plugin 'web-keenable' registered web provider: keenable
+2026-10-27 16:20:11,527 INFO hermes_cli.plugins: Plugin 'web-openai-native' registered web provider: openai-native
+2026-10-27 16:20:11,528 INFO hermes_cli.plugins: Plugin 'web-parallel' registered web provider: parallel
+2026-10-27 16:20:11,530 INFO hermes_cli.plugins: Plugin 'web-perplexity' registered web provider: perplexity
+2026-10-27 16:20:11,531 INFO hermes_cli.plugins: Plugin 'web-searxng' registered web provider: searxng
+2026-10-27 16:20:11,533 INFO hermes_cli.plugins: Plugin 'web-tavily' registered web provider: tavily
+2026-10-27 16:20:11,535 INFO hermes_cli.plugins: Plugin 'web-xai' registered web provider: xai
+2026-10-27 16:20:11,536 INFO hermes_cli.plugins: Plugin discovery complete: 57 found, 52 enabled
+2026-10-27 16:20:11,864 INFO run_agent: Loaded environment variables from /Users/scomi/.hermes/profiles/programmer/.env
+2026-10-27 16:20:11,974 INFO tools.registry: check_fn _a2a_tools_available returned False; dependent tools will be unavailable this turn
+2026-10-27 16:20:11,976 INFO tools.registry: check_fn check_browser_back_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:20:11,977 INFO tools.registry: check_fn check_browser_navigate_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:20:11,977 INFO tools.registry: check_fn _browser_cdp_check returned False; dependent tools will be unavailable this turn
+2026-10-27 16:20:11,978 INFO tools.registry: check_fn check_browser_snapshot_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:20:11,979 INFO tools.registry: check_fn check_browser_click_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:20:11,981 INFO tools.registry: check_fn check_browser_click_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:20:11,981 INFO tools.registry: check_fn check_browser_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:20:11,982 INFO tools.registry: check_fn check_browser_type_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:20:11,983 INFO tools.registry: check_fn _browser_dialog_check returned False; dependent tools will be unavailable this turn
+2026-10-27 16:20:11,983 INFO tools.registry: check_fn check_browser_scroll_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:20:11,985 INFO tools.registry: check_fn check_browser_press_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:20:11,986 INFO tools.registry: check_fn check_browser_vision_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:20:12,021 INFO tools.registry: check_fn <lambda> returned False; dependent tools will be unavailable this turn
+2026-10-27 16:20:12,021 INFO tools.registry: check_fn check_discord_tool_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:20:12,022 INFO tools.registry: check_fn _check_feishu returned False; dependent tools will be unavailable this turn
+2026-10-27 16:20:12,028 INFO tools.registry: check_fn _check_yuanbao returned False; dependent tools will be unavailable this turn
+2026-10-27 16:20:12,042 INFO tools.registry: check_fn check_image_generation_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:20:12,045 INFO tools.registry: check_fn _check_spotify_available returned False; dependent tools will be unavailable this turn
+2026-10-27 16:20:12,116 WARNING agent.auxiliary_client: resolve_provider_client: named custom provider 'Ollama' has no resolvable api_key — request will be sent with placeholder no-key-required and will 401 on auth-required endpoints
+2026-10-27 16:20:12,117 INFO agent.auxiliary_client: Vision auto-detect: using main provider ollama-launch (gemma4:e4b)
+2026-10-27 16:20:12,128 INFO agent.credential_pool: credential pool: no available entries (all exhausted or empty)
+2026-10-27 16:20:12,131 INFO tools.registry: check_fn check_video_generation_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:20:12,131 INFO tools.registry: check_fn _check_xai_video_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:20:12,247 INFO agent.credential_pool: credential pool: no available entries (all exhausted or empty)
+2026-10-27 16:20:12,250 INFO tools.registry: check_fn check_x_search_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:20:12,289 INFO tools.tool_search: tool_search activated (tier 1): 22 core/visible tools kept, 5 deferred (~4851 tokens), listing full (budget ~4000 tokens)
+2026-10-27 16:20:34,012 WARNING cli: Background MCP discovery previously exited with no connected servers; retrying discovery thread
+2026-10-27 16:20:34,031 INFO run_agent: OpenAI client created (agent_init, shared=True) thread=Thread-6 (_tui_process_loop):6287142912 provider=custom base_url=http://127.0.0.1:11434/v1 model=gemma4:e4b
+2026-10-27 16:20:34,118 INFO tools.tool_search: tool_search activated (tier 1): 22 core/visible tools kept, 5 deferred (~4851 tokens), listing full (budget ~4000 tokens)
+2026-10-27 16:20:34,374 INFO [20261027_162011_7e15aa] agent.turn_context: conversation turn: session=20261027_162011_7e15aa model=gemma4:e4b provider=custom platform=cli history=0 msg='write a for loop in python from 1 to 10 and leave it in a file named test.py wit...'
+2026-10-27 16:20:34,572 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-9 (<lambda>):6394540032 provider=custom base_url=http://127.0.0.1:11434/v1 model=gemma4:e4b
+2026-10-27 16:21:17,342 INFO [20261027_162011_7e15aa] agent.conversation_loop: API call #1: model=gemma4:e4b provider=custom in=14049 out=172 total=14221 latency=42.8s id=chatcmpl-37
+2026-10-27 16:21:17,436 INFO tools.file_tools: Creating new local environment for task default...
+2026-10-27 16:21:17,482 INFO tools.environments.base: Session snapshot created (session=821a53e61555, cwd=/Users/scomi/Research)
+2026-10-27 16:21:17,482 INFO tools.file_tools: local environment ready for task default
+2026-10-27 16:21:17,577 INFO [20261027_162011_7e15aa] agent.tool_executor: tool write_file completed (0.15s, 204 chars)
+2026-10-27 16:21:21,927 INFO [20261027_162011_7e15aa] agent.conversation_loop: API call #2: model=gemma4:e4b provider=custom in=14184 out=124 total=14308 latency=4.3s cache=14045/14184 (99%) id=chatcmpl-599
+2026-10-27 16:21:21,940 INFO [20261027_162011_7e15aa] agent.conversation_loop: Turn ended: reason=text_response(finish_reason=stop) model=gemma4:e4b api_calls=2/500 budget=2/500 tool_turns=1 last_msg_role=assistant response_len=87 session=20261027_162011_7e15aa
+2026-10-27 16:21:21,947 INFO agent.auxiliary_client: Auxiliary auto-detect: using main provider custom (gemma4:e4b)
+2026-10-27 16:21:21,948 INFO agent.auxiliary_client: Auxiliary title_generation: using custom (gemma4:e4b) at http://127.0.0.1:11434/v1/
+2026-10-27 16:22:51,859 INFO tools.terminal_tool: Manually cleaned up environment for task: default
+2026-10-27 16:22:51,861 INFO tools.terminal_tool: Cleaned 1 environments
+2026-10-27 16:22:51,867 INFO cli: CLI cleanup calling memory shutdown for session 20261027_162011_7e15aa with 4 message(s)
+2026-10-27 16:29:01,510 INFO hermes_cli.plugins: Plugin 'browser-browser-use' registered browser provider: browser-use
+2026-10-27 16:29:01,512 INFO hermes_cli.plugins: Plugin 'browser-browserbase' registered browser provider: browserbase
+2026-10-27 16:29:01,514 INFO hermes_cli.plugins: Plugin 'browser-firecrawl' registered browser provider: firecrawl
+2026-10-27 16:29:01,554 INFO hermes_cli.plugins: Plugin 'deepinfra' registered image_gen provider: deepinfra
+2026-10-27 16:29:01,555 INFO hermes_cli.plugins: Plugin 'fal' registered image_gen provider: fal
+2026-10-27 16:29:01,556 INFO hermes_cli.plugins: Plugin 'krea' registered image_gen provider: krea
+2026-10-27 16:29:01,556 INFO hermes_cli.plugins: Plugin 'meta-ai-image-gen' registered image_gen provider: meta-ai
+2026-10-27 16:29:01,559 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-10-27 16:29:01,560 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-10-27 16:29:01,561 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: openrouter
+2026-10-27 16:29:01,561 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: nous
+2026-10-27 16:29:01,563 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-10-27 16:29:01,586 INFO hermes_cli.plugins: Plugin 'deepinfra' registered video_gen provider: deepinfra
+2026-10-27 16:29:01,587 INFO hermes_cli.plugins: Plugin 'fal' registered video_gen provider: fal
+2026-10-27 16:29:01,588 INFO hermes_cli.plugins: Plugin 'openrouter' registered video_gen provider: openrouter
+2026-10-27 16:29:01,589 INFO hermes_cli.plugins: Plugin 'xai' registered video_gen provider: xai
+2026-10-27 16:29:01,594 INFO hermes_cli.plugins: Plugin 'web-brave-free' registered web provider: brave-free
+2026-10-27 16:29:01,597 INFO hermes_cli.plugins: Plugin 'web-ddgs' registered web provider: ddgs
+2026-10-27 16:29:01,599 INFO hermes_cli.plugins: Plugin 'web-exa' registered web provider: exa
+2026-10-27 16:29:01,603 INFO hermes_cli.plugins: Plugin 'web-firecrawl' registered web provider: firecrawl
+2026-10-27 16:29:01,606 INFO hermes_cli.plugins: Plugin 'web-keenable' registered web provider: keenable
+2026-10-27 16:29:01,611 INFO hermes_cli.plugins: Plugin 'web-openai-native' registered web provider: openai-native
+2026-10-27 16:29:01,614 INFO hermes_cli.plugins: Plugin 'web-parallel' registered web provider: parallel
+2026-10-27 16:29:01,617 INFO hermes_cli.plugins: Plugin 'web-perplexity' registered web provider: perplexity
+2026-10-27 16:29:01,620 INFO hermes_cli.plugins: Plugin 'web-searxng' registered web provider: searxng
+2026-10-27 16:29:01,623 INFO hermes_cli.plugins: Plugin 'web-tavily' registered web provider: tavily
+2026-10-27 16:29:01,626 INFO hermes_cli.plugins: Plugin 'web-xai' registered web provider: xai
+2026-10-27 16:29:01,627 INFO hermes_cli.plugins: Plugin discovery complete: 57 found, 52 enabled
+2026-10-27 16:29:02,075 INFO tools.registry: check_fn check_browser_back_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:29:02,076 INFO tools.registry: check_fn _browser_cdp_check returned False; dependent tools will be unavailable this turn
+2026-10-27 16:29:02,076 INFO tools.registry: check_fn check_browser_click_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:29:02,076 INFO tools.registry: check_fn check_browser_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:29:02,077 INFO tools.registry: check_fn _browser_dialog_check returned False; dependent tools will be unavailable this turn
+2026-10-27 16:29:02,234 INFO tools.registry: check_fn check_browser_navigate_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:29:02,234 INFO tools.registry: check_fn check_browser_press_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:29:02,234 INFO tools.registry: check_fn check_browser_scroll_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:29:02,235 INFO tools.registry: check_fn check_browser_snapshot_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:29:02,235 INFO tools.registry: check_fn check_browser_type_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:29:02,235 INFO tools.registry: check_fn check_browser_vision_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:29:02,240 INFO tools.registry: check_fn check_image_generation_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:29:02,240 INFO tools.registry: check_fn <lambda> returned False; dependent tools will be unavailable this turn
+2026-10-27 16:29:02,322 INFO tools.tool_search: tool_search activated (tier 1): 22 core/visible tools kept, 5 deferred (~4851 tokens), listing full (budget ~4000 tokens)
+2026-10-27 16:29:02,322 INFO tools.registry: check_fn _a2a_tools_available returned False; dependent tools will be unavailable this turn
+2026-10-27 16:29:02,323 INFO tools.registry: check_fn check_discord_tool_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:29:02,323 INFO tools.registry: check_fn _check_feishu returned False; dependent tools will be unavailable this turn
+2026-10-27 16:29:02,326 INFO tools.registry: check_fn _check_yuanbao returned False; dependent tools will be unavailable this turn
+2026-10-27 16:29:02,327 INFO tools.registry: check_fn _check_spotify_available returned False; dependent tools will be unavailable this turn
+2026-10-27 16:29:02,353 WARNING agent.auxiliary_client: resolve_provider_client: named custom provider 'Ollama' has no resolvable api_key — request will be sent with placeholder no-key-required and will 401 on auth-required endpoints
+2026-10-27 16:29:02,354 INFO agent.auxiliary_client: Vision auto-detect: using main provider ollama-launch (gemma4:e4b)
+2026-10-27 16:29:02,356 INFO agent.credential_pool: credential pool: no available entries (all exhausted or empty)
+2026-10-27 16:29:02,357 INFO tools.registry: check_fn check_video_generation_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:29:02,357 INFO tools.registry: check_fn _check_xai_video_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:29:02,357 INFO agent.credential_pool: credential pool: no available entries (all exhausted or empty)
+2026-10-27 16:29:02,358 INFO tools.registry: check_fn check_x_search_requirements returned False; dependent tools will be unavailable this turn
+2026-10-27 16:29:02,387 INFO run_agent: Loaded environment variables from /Users/scomi/.hermes/profiles/programmer/.env

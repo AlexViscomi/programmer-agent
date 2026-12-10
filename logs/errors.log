@@ -1,0 +1,16 @@
+2026-10-27 15:46:52,688 WARNING agent.auxiliary_client: resolve_provider_client: named custom provider 'Ollama' has no resolvable api_key — request will be sent with placeholder no-key-required and will 401 on auth-required endpoints
+2026-10-27 15:47:11,102 WARNING cli: Background MCP discovery previously exited with no connected servers; retrying discovery thread
+2026-10-27 15:48:38,687 WARNING agent.auxiliary_unavailable: Auxiliary Nous client unavailable: Nous Portal runtime credentials unavailable: Hermes is not logged into Nous Portal. Run `hermes -p programmer model` to re-authenticate. (code: nous_auth_missing)
+2026-10-27 15:48:38,687 WARNING agent.auxiliary_client: Auxiliary Nous client unavailable: no Nous authentication found (run: hermes auth).
+2026-10-27 15:48:38,687 WARNING agent.auxiliary_client: resolve_provider_client: nous requested but Nous Portal not configured (run: hermes auth)
+2026-10-27 15:48:38,693 WARNING agent.auxiliary_client: Auxiliary Nous client unavailable: no Nous authentication found (run: hermes auth).
+2026-10-27 15:48:38,693 WARNING agent.auxiliary_client: resolve_provider_client: nous requested but Nous Portal not configured (run: hermes auth)
+2026-10-27 15:48:38,749 WARNING agent.auxiliary_client: Auxiliary Nous client unavailable: no Nous authentication found (run: hermes auth).
+2026-10-27 15:48:38,749 WARNING agent.auxiliary_client: resolve_provider_client: nous requested but Nous Portal not configured (run: hermes auth)
+2026-10-27 15:48:38,756 WARNING agent.auxiliary_client: Auxiliary Nous client unavailable: no Nous authentication found (run: hermes auth).
+2026-10-27 15:48:38,756 WARNING agent.auxiliary_client: resolve_provider_client: nous requested but Nous Portal not configured (run: hermes auth)
+2026-10-27 15:48:47,621 WARNING cli: Background MCP discovery previously exited with no connected servers; retrying discovery thread
+2026-10-27 16:19:42,216 WARNING agent.auxiliary_client: resolve_provider_client: named custom provider 'Ollama' has no resolvable api_key — request will be sent with placeholder no-key-required and will 401 on auth-required endpoints
+2026-10-27 16:20:12,116 WARNING agent.auxiliary_client: resolve_provider_client: named custom provider 'Ollama' has no resolvable api_key — request will be sent with placeholder no-key-required and will 401 on auth-required endpoints
+2026-10-27 16:20:34,012 WARNING cli: Background MCP discovery previously exited with no connected servers; retrying discovery thread
+2026-10-27 16:29:02,353 WARNING agent.auxiliary_client: resolve_provider_client: named custom provider 'Ollama' has no resolvable api_key — request will be sent with placeholder no-key-required and will 401 on auth-required endpoints

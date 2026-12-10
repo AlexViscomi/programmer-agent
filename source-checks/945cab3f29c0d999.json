@@ -1,0 +1,27 @@
+{
+  "identity": {
+    "root": "/Users/scomi/.hermes/hermes-agent",
+    "home": "/Users/scomi/.hermes/profiles/programmer",
+    "head": "8a33891bdd58c3e0795ebfb277bcdde1003e91ea",
+    "origin": "https://github.com/NousResearch/hermes-agent.git",
+    "branch": "main",
+    "channel": "main",
+    "embedded": null,
+    "branchOverride": false,
+    "channelProtocol": 1
+  },
+  "ts": 1793130405.60974,
+  "status": {
+    "supported": true,
+    "hermesRoot": "/Users/scomi/.hermes/hermes-agent",
+    "behind": -1,
+    "commits": [],
+    "currentSha": "8a33891bdd58c3e0795ebfb277bcdde1003e91ea",
+    "currentBranch": "main",
+    "dirty": false,
+    "branch": "main",
+    "fetchedAt": 1793130405609,
+    "targetSha": "384e4bde566d35c0cda4f60d696e5fb76a71d1a3",
+    "updateAvailable": true
+  }
+}
